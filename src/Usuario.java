@@ -1,12 +1,11 @@
 import java.util.ArrayList;
 public class Usuario {
     private String nome;
-    private ArrayList<ItemBiblioteca> itensEmprestados;
+    private ArrayList<ItemBiblioteca> itensEmprestados = new ArrayList<>();
     private double multa = 0.0;
 
     public Usuario(String nome) {
         this.nome = nome;
-        this.itensEmprestados = new ArrayList<>();
     }
 
     public boolean pegarEmprestado(ItemBiblioteca item){
