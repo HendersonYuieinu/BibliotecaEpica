@@ -16,7 +16,7 @@ public class Usuario {
             return false;
         }
         if(itensEmprestados.size() >= 3){
-            System.out.println("O usuario " + this.nome + " ja nao cabe mais na lista pai");
+            System.out.println("O item " + item.getTitulo() + " nao cabe mais na lista do " + this.nome);
             return false;
         }
         item.emprestar();
